@@ -232,12 +232,12 @@ function renderOrderPlainText(order) {
     `- Delivery Method: Courier`,
     ``,
     `ITEMS IN THIS ORDER:`,
-    `- 1x Hisense 198L Chest Freezer with Seamless Frame & Boundless Door - R 999.00`,
+    `- 1x Hisense 198L Chest Freezer with Seamless Frame & Boundless Door - R 899.00`,
     ``,
     `PAYMENT SUMMARY:`,
-    `- Subtotal: R 999.00`,
+    `- Subtotal: R 899.00`,
     `- Shipping: Free`,
-    `- Total Paid: R 999.00`,
+    `- Total Paid: R 899.00`,
     ``,
     `TRACK YOUR ORDER:`,
     `${trackUrl}`,
@@ -552,7 +552,7 @@ async function handler(req, res) {
                     || 'Hisense 198L Chest Freezer with Seamless Frame & Boundless Door';
   const productPrice = item.totalPrice != null
                     ? item.totalPrice
-                    : (item.price != null ? item.price : (payload.amount != null ? payload.amount : 999));
+                    : (item.price != null ? item.price : (payload.amount != null ? payload.amount : 899));
   const currency     = item.currency || payload.currency || 'ZAR';
 
   // Product image: per-product env var or default
